@@ -1,21 +1,21 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="beIN_SPORTS_MAX_1" tvg-name="beIN SPORTS MAX 1" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-max1.png" group-title="beIN SPORTS MAX",beIN SPORTS MAX 1
-http://asmrasmr.live:8080/live/5622096748/5630119840/1295253.m3u8
+http://rafiontools.store:8080/62927374738998/27137325284748/460861
 
 #EXTINF:-1 tvg-id="beIN_SPORTS_MAX_2" tvg-name="beIN SPORTS MAX 2" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-max2.png" group-title="beIN SPORTS MAX",beIN SPORTS MAX 2
-http://asmrasmr.live:8080/live/5622096748/5630119840/1295254.m3u8
+http://rafiontools.store:8080/62927374738998/27137325284748/460864
 
 #EXTINF:-1 tvg-id="beIN_SPORTS_MAX_3" tvg-name="beIN SPORTS MAX 3" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-max3.png" group-title="beIN SPORTS MAX",beIN SPORTS MAX 3
-http://asmrasmr.live:8080/live/5622096748/5630119840/1295255.m3u8
+http://rafiontools.store:8080/62927374738998/27137325284748/460867
 
 #EXTINF:-1 tvg-id="beIN_SPORTS_MAX_4" tvg-name="beIN SPORTS MAX 4" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-max4.png" group-title="beIN SPORTS MAX",beIN SPORTS MAX 4
-http://asmrasmr.live:8080/live/5622096748/5630119840/1295256.m3u8
+http://rafiontools.store:8080/62927374738998/27137325284748/460870
 
 #EXTINF:-1 tvg-id="beIN_SPORTS_MAX_5" tvg-name="beIN SPORTS MAX 5" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-max5.png" group-title="beIN SPORTS MAX",beIN SPORTS MAX 5
-http://asmrasmr.live:8080/live/5622096748/5630119840/1295257.m3u8
+http://rafiontools.store:8080/62927374738998/27137325284748/460873
 
 #EXTINF:-1 tvg-id="beIN_SPORTS_MAX_6" tvg-name="beIN SPORTS MAX 6" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-max6.png" group-title="beIN SPORTS MAX",beIN SPORTS MAX 6
-http://asmrasmr.live:8080/live/5622096748/5630119840/1295258.m3u8
+http://rafiontools.store:8080/62927374738998/27137325284748/460876
 
 #EXTINF:-1 tvg-id="beIN_SPORTS_NEWS" tvg-name="beIN SPORTS NEWS" tvg-logo="https://raw.githubusercontent.com/jandb1/logos/main/bein-news.png" group-title="beIN SPORTS MAX",beIN SPORTS NEWS
 http://asmrasmr.live:8080/live/5622096748/5630119840/1246125.m3u8
